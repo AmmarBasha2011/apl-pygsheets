@@ -1,20 +1,20 @@
 {
-  "name": "pygsheets",
-  "package": "pygsheets",
-  "version": "1.0.0",
-  "title": "مكتبة pygsheets — مكتبة pygsheets للغة APL للغة APL",
-  "description": "مكتبة pygsheets للغة APL. كلمات عربية للغة APL تلف حزمة pygsheets.",
-  "entry": "pygsheets_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pygsheets"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pygsheets"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pygsheets"
+ "name": "pygsheets",
+ "package": "pygsheets",
+ "version": "1.0.0",
+ "title": "مكتبة pygsheets للغة APL",
+ "description": "مكتبة pygsheets للغة APL. كلمات عربية للغة APL تلف حزمة pygsheets.",
+ "entry": "pygsheets_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pygsheets"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pygsheets"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pygsheets"
 }
